@@ -407,3 +407,7 @@ description of each table.
   [AdventSeq/convert_ViraQuant_scan_to_ncbitaxon.md](AdventSeq/convert_ViraQuant_scan_to_ncbitaxon.md)
 - `convert-rvdb-to-json` (`AdventSeq/convert_rvdb_to_json.py`) — see [AdventSeq/convert_rvdb_to_json.md](AdventSeq/convert_rvdb_to_json.md)
 - `add-rvdb-columns` (`AdventSeq/add_rvdb_columns.py`) — see [AdventSeq/add_rvdb_columns.md](AdventSeq/add_rvdb_columns.md)
+
+## License
+
+[GNU Affero General Public License v3.0](LICENSE) or any later version. See [LICENSE](LICENSE).
